@@ -9,7 +9,6 @@ sys.setrecursionlimit(10000)
 
 NAMA_FILE_CSV = "spotify-tracks-dataset-detailed.csv"
 
-
 def baca_dataset(nama_file):
     """
     Membaca dan membersihkan dataset Spotify dari file CSV ke dalam list of dictionary.
